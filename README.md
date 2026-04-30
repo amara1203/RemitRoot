@@ -4,6 +4,17 @@
 
 ---
 
+## Project Description
+RemitRoot is a decentralized remittance management dApp built on Stellar's Soroban smart contract platform. It enables Overseas Filipino Workers (OFWs) to deposit USDC into a programmable on-chain allowance contract that automatically enforces how much their family back home can claim — and how often.
+Unlike traditional remittance services (Western Union, Remitly, bank wire), RemitRoot removes the middleman entirely. The OFW sets the rules: deposit once, configure a weekly allowance amount, and the contract enforces it trustlessly. No bank account required on either end. No 6–8% transfer fee. No 1–2 day delay.
+The core flow in one sentence: An OFW in Riyadh deposits 1,000 USDC into a Soroban contract, sets a 200 USDC/week claimable allowance for their family's Stellar wallet in Iloilo, and the contract releases exactly that amount every 7 days — nothing more, nothing less, enforced by code.
+
+## Project Vision
+RemitRoot's vision is to make programmable family finance a reality for the 10+ million OFWs worldwide who collectively send over $36 billion home to the Philippines annually — and the hundreds of millions of migrant workers globally who face the same problem.
+We believe that financial control and financial access should not be mutually exclusive. Today, an OFW must choose between sending money home (losing 7% in fees and all spending visibility) or not sending at all. RemitRoot gives them a third option: send smarter.
+The long-term vision is a world where remittances are not just cheaper — they are structured. Where a parent working abroad can ensure tuition gets paid before leisure spending happens. Where a family can build savings on-chain without needing a Filipino bank account. Where financial trust between migrant workers and their families is encoded in transparent, auditable smart contracts rather than phone calls and hope.
+Stellar is the only L1 where this vision is economically viable at scale — sub-cent fees mean a 200 USDC weekly transfer doesn't get eaten by gas costs, and 5-second finality means the family isn't waiting overnight for funds to clear.
+
 ## Problem
 
 An OFW nurse in Riyadh sends ₱15,000/month to her parents in Iloilo via Western Union, paying
@@ -16,6 +27,36 @@ RemitRoot lets the OFW deposit USDC into a Soroban smart contract and configure 
 allowance (e.g. ₱5,000 every 7 days). The family's wallet can claim each period — no more,
 no less. Stellar's 5-second settlement and sub-cent fees make weekly micro-remittances economically
 viable for the first time.
+
+## Future Scope
+Phase 1 — Core MVP (Hackathon)
+
+Soroban contract: deposit, weekly claim, emergency withdraw
+React mobile-first frontend + Freighter wallet integration
+Stellar testnet deployment with demo flow
+
+Phase 2 — Anchor Integration (3–6 months)
+
+Integrate with Coins.ph or GCash as a Stellar anchor so family members can cash out USDC → PHP directly to their e-wallet without touching a crypto exchange
+Integrate with Bitazza (Thailand) or IndodaX (Indonesia) for regional expansion to Thai and Indonesian migrant workers
+
+Phase 3 — Smart Allowance Rules (6–9 months)
+
+Category-locked tranches — e.g. 100 USDC earmarked for tuition (redeemable only at school anchor address), 100 USDC for groceries, 50 USDC unrestricted
+Multi-beneficiary splits — OFW splits one deposit between spouse, parents, and child's education fund in configurable percentages
+Emergency override — biometric-gated emergency full release for family medical crises
+
+Phase 4 — Savings & DeFi Layer (9–12 months)
+
+Idle USDC in the contract earns yield via Blend Protocol (Stellar's native lending market) — OFW deposits grow between claim periods
+Family can opt into an auto-savings mode where 10% of each claim is forwarded to a locked savings sub-contract
+Dashboard showing total sent, total saved, and projected annual savings vs. traditional remittance services
+
+Phase 5 — Cross-Border Expansion (12–18 months)
+
+Extend to Indonesian TKI workers in Malaysia, Bangladeshi garment workers in UAE, Vietnamese workers in Japan — all using the same contract with localized anchor off-ramps
+Partner with NGOs (Atikha, IOM) to offer financial literacy modules triggered on each claim event
+On-chain credit scoring based on consistent deposit history — enabling OFW families to access microloans against their remittance track record
 
 ---
 
