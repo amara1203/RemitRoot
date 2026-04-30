@@ -131,6 +131,11 @@ soroban contract invoke \
 
 ---
 
+## Deployed Contract Links
+https://stellar.expert/explorer/testnet/tx/6c2265b455bb597bd9dca758a15a7bca4d1492eaa89849d18eb32a4fa73eb47b
+https://lab.stellar.org/r/testnet/contract/CDRR2XVJRCJ342M2VKH3B332CU7V7JBIQC2K6H7SNN553B6BZXWXTJDW
+
+
 ## License
 
 MIT
